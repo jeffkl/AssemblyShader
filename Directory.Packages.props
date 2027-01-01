@@ -1,7 +1,7 @@
 <Project>
   <PropertyGroup>
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
-    <MicrosoftBuildPackageVersion>18.10.1</MicrosoftBuildPackageVersion>
+    <MicrosoftBuildPackageVersion>18.13.1</MicrosoftBuildPackageVersion>
     <NuGetPackageVersion>6.14.3</NuGetPackageVersion>
   </PropertyGroup>
   <ItemGroup>
